@@ -1,0 +1,6 @@
+# Ignore environment variables and credentials
+.env
+llm-council-481015-ae49fd40f4db.json
+./venv/
+./.env
+./llm-council-481015-ae49fd40f4db.json
